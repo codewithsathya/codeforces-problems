@@ -11629,5 +11629,21 @@
   "2299:D": true,
   "2299:C": true,
   "2299:B": true,
-  "2299:A": true
+  "2299:A": true,
+  "2304:G1": true,
+  "2304:C": true,
+  "2304:A": true,
+  "2303:D1": true,
+  "2303:C": true,
+  "2303:A": true,
+  "2302:H": true,
+  "2302:G": true,
+  "2302:F2": true,
+  "2302:F1": true,
+  "2302:E": true,
+  "2302:D2": true,
+  "2302:D1": true,
+  "2302:C": true,
+  "2302:B": true,
+  "2302:A": true
 }
